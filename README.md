@@ -2,11 +2,11 @@
 
 A responsive personal portfolio website built with **plain HTML, CSS, and JavaScript** (no frameworks). It presents my profile as an aspiring AI/ML developer, along with my education, technical skills, academic projects, certifications, and contact details.
 
-🔗 **Live site:** https://gayathri0p0s.github.io/Portfolio-Website/
+ **Live site:** https://gayathri0p0s.github.io/Portfolio-Website/
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Hero section** with name, one-line pitch, and a downloadable résumé
 - **About, Education, Skills, Projects, and Contact** sections
@@ -17,7 +17,7 @@ A responsive personal portfolio website built with **plain HTML, CSS, and JavaSc
 - **Semantic HTML** (`header`, `nav`, `main`, `section`, `footer`) plus a skip-to-content link
 - Respects `prefers-reduced-motion` for users who prefer less animation
 
-## 🛠 Built with
+##  Built with
 
 | Technology | Used for |
 | --- | --- |
@@ -25,7 +25,7 @@ A responsive personal portfolio website built with **plain HTML, CSS, and JavaSc
 | CSS3 | Layout (Flexbox / Grid), theming with CSS variables, responsive media queries |
 | JavaScript (vanilla) | Mobile menu toggle, dark/light theme toggle, dynamic footer year |
 
-## 📁 Project structure
+##  Project structure
 
 ```
 Portfolio-Website/
@@ -37,7 +37,7 @@ Portfolio-Website/
 └── README.md
 ```
 
-## 🚀 Run locally
+##  Run locally
 
 **Option 1: VS Code with Live Server (recommended)**
 
@@ -53,28 +53,22 @@ Portfolio-Website/
 
 Double-click `index.html` to open it in your browser. No build step or dependencies are needed.
 
-## 🌐 Deploy with GitHub Pages
+##  Deploy with GitHub Pages
 
 1. Go to **Settings → Pages**.
 2. Under **Branch**, select `main` and `/ (root)`, then click **Save**.
 3. After a minute, the site is live at `https://gayathri0p0s.github.io/Portfolio-Website/`.
 
-## 📂 Featured projects
+## Featured projects
 
 1. **Synthetic Time-Series Data Generation Using TimeGAN**: generating realistic synthetic household electricity data, evaluated with PCA, t-SNE, and statistical analysis.
 2. **AI vs Human Text Detector**: an NLP classifier that separates AI-generated text from human-written text.
 3. **Product Review Sentiment Analysis**: a TF-IDF and machine-learning pipeline for classifying review sentiment.
 
-## 📬 Contact
+##  Contact
 
 - GitHub: [@GAYATHRI0p0s](https://github.com/GAYATHRI0p0s)
 - LinkedIn: [Gayathri P S](https://linkedin.com/in/gayathri-p-s-01a137318)
 - Email: gayathrips7304@gmail.com
 
-## 📝 Résumé
 
-The downloadable PDF lives at `assets/Gayathri-P-S-Resume.pdf`. Replace it whenever your résumé changes.
-
----
-
-Made with intention by Gayathri P S.
