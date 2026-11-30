@@ -70,5 +70,10 @@ Double-click `index.html` to open it in your browser. No build step or dependenc
 - GitHub: [@GAYATHRI0p0s](https://github.com/GAYATHRI0p0s)
 - LinkedIn: [Gayathri P S](https://linkedin.com/in/gayathri-p-s-01a137318)
 - Email: gayathrips7304@gmail.com
+## Résumé
+
+The downloadable PDF lives at `assets/Gayathri-P-S-Resume.pdf`. Replace it whenever your résumé changes.
+
+---
 
 
